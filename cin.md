@@ -1,0 +1,1 @@
+Cin belongs to iostream, and cin is used for input.
