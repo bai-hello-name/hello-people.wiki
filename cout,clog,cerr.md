@@ -2,6 +2,6 @@ Cout,clog and cerr belongs to iostream. Cout and clog are the same window as cer
 
 Cout is often used for normal output.
 
-Clog are often used to output logs.
+C l o g are often used to output logs.
 
 Cerr is often used to output exception text.
